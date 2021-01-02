@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "npx tap",
-    "start": "node index.js",
-    "dev": "nodemon index.js"
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js"
   },
   "author": "Ian Salazar",
   "license": "ISC",
